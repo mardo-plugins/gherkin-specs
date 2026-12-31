@@ -1,0 +1,53 @@
+{
+  "api": 1,
+  "id": "mardo.gherkin-specs",
+  "name": "Gherkin Specs",
+  "description": "Expand and lint Gherkin, trace requirements and generate JavaScript, TypeScript and Python step definitions.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.feature",
+    "*.md",
+    "*.markdown"
+  ],
+  "permissions": [
+    "files",
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "inspect",
+      "title": "Gherkin — Inspect scenarios and lint"
+    },
+    {
+      "id": "expand",
+      "title": "Gherkin — Copy expanded scenarios"
+    },
+    {
+      "id": "filter",
+      "title": "Gherkin — Copy scenarios by tag expression…"
+    },
+    {
+      "id": "matrix",
+      "title": "Gherkin — Copy traceability matrix"
+    },
+    {
+      "id": "vault",
+      "title": "Gherkin — Copy vault matrix and lint report"
+    },
+    {
+      "id": "javascript",
+      "title": "Gherkin Specs · Copy JavaScript step definitions"
+    },
+    {
+      "id": "typescript",
+      "title": "Gherkin Specs · Copy TypeScript step definitions"
+    },
+    {
+      "id": "python",
+      "title": "Gherkin Specs · Copy Python step definitions"
+    }
+  ]
+}
